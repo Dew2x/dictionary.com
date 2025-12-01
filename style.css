@@ -1,0 +1,116 @@
+/* Basic Reset and Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    width: 90%;
+    max-width: 600px;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #4a4a4a;
+    margin-bottom: 30px;
+}
+
+/* Search Box Styling */
+.search-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+#inp-word {
+    width: 75%;
+    padding: 10px 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#inp-word:focus {
+    border-color: #6c63ff;
+}
+
+#search-btn {
+    width: 25%;
+    background-color: #6c63ff;
+    color: #fff;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+#search-btn:hover {
+    background-color: #554dcc;
+}
+
+/* Result Styling */
+.result {
+    text-align: left;
+}
+
+.result h3 {
+    color: #6c63ff;
+    margin: 20px 0 10px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 5px;
+}
+
+.result p {
+    color: #777;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+    color: #888;
+    font-size: 14px;
+}
+
+.word-details {
+    color: #4a4a4a;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.word-details span {
+    font-size: 18px;
+    font-weight: 400;
+    color: #6c63ff;
+    margin-left: 10px;
+}
+
+/* Definition Styling */
+.definition-list {
+    margin-left: 20px;
+}
+
+.definition-list li {
+    margin-bottom: 10px;
+}
